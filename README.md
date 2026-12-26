@@ -5,7 +5,7 @@
 <h1>Hey there, I'm Neraj Lal 👋</h1>
 
 <a href="https://github.com/nerajlal">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=EF93C4&center=false&vCenter=true&width=500&lines=Full+Stack+Developer;Laravel+%7C+Shopify+Specialist;AI+%26+LLM+Integrations;Building+SaaS+%26+Production+Web+Apps;Turning+Ideas+Into+Working+Products" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=EF93C4&center=false&vCenter=true&width=500&lines=Python+Backend+%26+Applied+AI+Engineer;Django+%7C+FastAPI+%7C+React;Claude+%26+Gemini+LLM+Integrations;Builder+of+WritePost+%26+Shopify+Apps;3%2B+Years+Shipping+Production+APIs" alt="Typing SVG">
 </a>
 
 <p>
@@ -45,24 +45,24 @@
 
 ## 👨‍💻 About Me
 
-I'm **Neraj Lal**, a Full Stack Developer focused on building modern web applications, Shopify apps, SaaS products, and AI-powered solutions.
+I'm **Neraj Lal S**, a **Python Backend & Applied AI Engineer** with **3+ years** of experience shipping production APIs, integrations, and AI automation.
 
-I enjoy taking an idea from **concept → architecture → development → deployment → production**.
+I work directly with clients from **discovery → architecture → prototype → production rollout → support**.
 
-- 🚀 Full Stack Web Development
-- 🛍️ Shopify App Development
-- 🤖 AI & LLM Integrations
-- 🏗️ SaaS & Multi-Tenant Applications
-- ☁️ Cloud Deployment & Server Management
-- ⚡ Laravel, PHP, JavaScript & React
-- 🐍 Exploring Python & Django
+- 🐍 Python Backend (Django, FastAPI, REST & GraphQL APIs)
+- 🤖 Applied AI (Claude API, Gemini API, OpenAI, Agentic Workflows)
+- ✍️ Builder of [WritePost](https://writepost.app) — AI Content Operations SaaS
+- 🛍️ Shopify Apps & OS 2.0 Blocks (Profit Saver, Page Booster, Marginmate, Variant Image Manager, SectionKit)
+- 🏗️ Multi-Tenant SaaS, OAuth2, JWT & Granular RBAC
+- 🗄️ PostgreSQL, MySQL & Redis Caching (99.9% Uptime)
+- ☁️ Docker, DigitalOcean, Linux & Nginx Deployments
 
 > **Build things. Break things. Learn things. Ship things.**
 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,python,django,javascript,typescript,react,nextjs,nodejs,shopify,mysql,redis,docker,git,github,linux,nginx&perline=5&theme=dark" width="100%" alt="Tech stack">
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,react,ts,nodejs,postgres,mysql,redis,docker,linux,nginx,git,github,shopify&perline=5&theme=dark" width="100%" alt="Tech stack">
 
 </td>
 </tr>
@@ -88,5 +88,5 @@ I enjoy taking an idea from **concept → architecture → development → deplo
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&text=Keep%20Building%20%E2%80%A2%20Keep%20Learning%20%E2%80%A2%20Keep%20Shipping&fontSize=19&fontColor=ffffff&fontAlignY=65&color=gradient&customColorList=6,12,20,24" width="100%" alt="Waving footer">
 <br>
-<sub><b>© Neraj Lal</b> · Full Stack Developer · Shopify · AI · SaaS</sub>
+<sub><b>© Neraj Lal S</b> · Python Backend & Applied AI Engineer · Django · FastAPI · React · Claude/Gemini</sub>
 </div>
